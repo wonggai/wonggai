@@ -1,7 +1,7 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-dark.svg?v=5" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/profile-light.svg?v=5" />
-  <img alt="Wong Gai — Full-stack engineer building native macOS tools and local-first AI workflows" src="./assets/profile-dark.svg?v=5" width="100%" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/pipboy-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/pipboy-light.svg" />
+  <img alt="Wong Gai — Full-stack engineer building native macOS tools and local-first AI workflows" src="./assets/pipboy-dark.svg" width="100%" />
 </picture>
 
 <br />
